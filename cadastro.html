@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Escolar</title>
+    <link rel="stylesheet" href="estilo.css">
+
+
+</head>
+
+<body>
+
+    <head>
+        <h1>Sistema de Gestão Escolar</h1>
+    </head>
+    <fieldset>
+        <legend class="entrada-dados">Solicitação de Dados</legend>
+        <h2>Dados Pessoais</h2>
+        <form class="caixa-formularios">
+            <div>
+                <p>
+                    Nome: <input type="text" name="Nome" id="inome" required placeholder="Digite somente seu nome aqui">
+                </p>
+                <p>
+                    Sobrenome: <input type="text" name="Sobrenome" id="isobrenome" required
+                        placeholder="Digite somente seu sobrenome">
+                </p>
+                <p>
+                    Data de Nascimento: <input type="date" name="Idade" id="iIdade" required>
+                </p>
+                <p>Gênero:</p>
+                <p>
+                    <input type="radio" name="genero" id="feminino" value="feminino" required>
+                    <label for="feminino">Feminino</label>
+                </p>
+                <p>
+                    <input type="radio" name="genero" id="masculino" value="masculino" required>
+                    <label for="masculino">Masculino</label>
+                </p>
+                <p>Inserir Foto</p>
+                <input type="file" name="foto" id="ifoto" required>
+                <h2>Endereço:</h2>
+                <label for="cep">CEP:</label>
+                <input type="text" name="cep" id="cep" required placeholder="digite cep da cidade">
+
+                <label for="rua">Rua</label>
+                <input type="text" name="nom-da-rua" id="irua" required placeholder="digite nome da rua">
+
+                <label for="rua">Número de Casa:</label>
+
+                <input type="text" name="casa" id="icasa" required placeholder="digite numero de casa">
+
+                <label for="rua">Bairro</label>
+
+                <input type="text" name="bairro" id="ibairro" required placeholder="digite nome de bairro">
+
+                <p>
+                <h2>Dados Acadêmicos:</h2>
+                <select name="cursos" id="icursos" required>
+                    <option value="disabled selected">Selecione o Curso</option>
+                    <option value="engenharia-de-sotfware">Fisioterapia</option>
+                    <option value="informatica">Engenharia de Computação</option>
+                    <option value="engenharia-energia">Engenharia de Energia</option>
+                    <option value="Medicina">Médicina</option>
+                    <option value="enfarmagem">Tecnologia de informação</option>
+                </select>
+                </p>
+
+                <p>
+                    <select name="periodo" id="iperiodo" required>
+                        <option value="disabled selected">Selecione Periodo de Aulas</option>
+                        <option value="manha">Manhã</option>
+                        <option value="tarde">Tarde</option>
+                        <option value="noite">Noite</option>
+                        <option value="integral">Integral</option>
+                    </select>
+
+                </p>
+                <select name="matricula" id="imatricula">
+                    <option value="disabled selected">Selecione sua matrícula</option>
+                    <option value="mantricula0">202600</option>
+                    <option value="mantricula1">202601</option>
+                    <option value="mantricula2">202602</option>
+                    <option value="mantricula3">202603</option>
+                    <option value="mantricula4">202604</option>
+                    <option value="mantricula5">202605</option>
+                    <option value="mantricula6">202606</option>
+                </select>
+
+                <p>
+                    <label>Escolher Status:</label>
+                </p>
+                <p>
+                    <label for="iativo">Ativo:</label>
+                    <input type="radio" name="status" id="iativo" value="ativo" required>
+                </p>
+                <p>
+                    <label for="icancelado">Cancelado:</label>
+                    <input type="radio" name="status" id="icancelado" value="cancelado" required>
+                </p>
+
+                <p>
+                    <label>Contatos:</label>
+                </p>
+                <p>
+                    Telefone: <input type="tel" name="telefone" id="itelefone" required placeholder="(48)9955352484">
+                </p>
+                <p>
+                    E-mail: <input type="email" name="email" id="iemail" required placeholder="2026@gmail.com">
+                </p>
+
+            </div>
+
+        </form>
+
+
+    </fieldset>
+    <div>
+        <form class="centralizar">
+            <table class="tabela" border="1">
+                <thead>
+                    <!-- Linha com dias de semanas -->
+                     <p><strong>Grade de Horários</strong></p>
+                    <tr>
+                        <th>Horários</th>
+                        <th>Segunda-Feira</th>
+                        <th>Terça-Feira</th>
+                        <th>Quarta-Feira</th>
+                        <th>Quinta-Feira</th>
+                        <th>Sexta-Feira</th>
+                    </tr>
+                </thead>
+                <!-- Linha com horário e as matérias -->
+                <tr>
+                    <td>08h00 - 12h30</td>
+                    <td>Introdução a Engenharia de computação</td>
+                    <td>Programação I</td>
+                    <td>Leitura e Produção de Texto</td>
+                    <td>Cálculo I</td>
+                    <td>Física I</td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <p>
+        <label for="idjustificatva"><strong>Justifica de solicitar a Matrícula</strong></label>
+        <textarea name="justificaiva" id="idjustificatva" cols="45" rows="5" placeholder="Em poucas palavras, explique o motivo de sua matricula nas disciplnas" required></textarea>
+    </p>
+<p>
+    <input type="checkbox" name="termos" id="idtermos" required>
+    <label for="idtermos">Declaro, que li e aceito o regulamento da instituição.</label>
+</p>
+
+    <p>
+        <input class="salvar" type="submit" value="Cadastrar" required>
+    </p>
+    <p>
+        <input class="cancelar" type="reset" value="Cancelar">
+    </p>
+
+    <p>
+        <input class="confirmar" type="submit" value="Confirmar" required>
+    </p>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+@charset "  UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee+Tint&family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee+Tint&family=Passion+One:wght@400;700;900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Bungee+Tint&family=Diplomata&family=Passion+One:wght@400;700;900&display=swap');
+
+body {
+    background-color: Whitesmoke;
+}
+
+body h1 {
+    background-color: rgba(41, 138, 106, 0.719);
+    color: black;
+    border: 4px solid;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px auto;
+    text-align: center;
+    width: fit-content;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-optical-sizing: auto;
+
+}
+
+.entrada-dados {
+    background-color: darkgoldenrod;
+    border-radius: 15px;
+    border: 5px;
+    padding: 15px;
+    margin: 15px;
+    font-family: "Passion One", sans-serif;
+    font-weight: 400;
+    font-style: bold;
+}
+
+fieldset h2 {
+    background-color: rgba(148, 87, 117, 0.596);
+    width: fit-content;
+    padding: 10px 20px;
+    border: 2px solid;
+    border-radius: 10px
+}
+
+/* Botão Salvar (Azul) */
+.salvar {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.salvar:hover {
+    background-color: SteelBlue;
+    color: White;
+}
+
+/* Botão Cancelar (Vermelho) */
+.cancelar {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.cancelar:hover {
+    background-color: DarkRed;
+    color: White;
+}
+
+/* Botão Confirmar (Verde) */
+.confirmar {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.confirmar:hover {
+    background-color: SeaGreen;
+    color: White;
+}
+
+.tabela {
+    margin-top: 20px;
+    border-collapse: collapse;
+    /* Deixa as bordas da tabela mais finas e elegantes */
+    width: 100%;
+    /* Faz a tabela ocupar a largura do formulário */
+}
+
+.tabela th,
+.tabela td {
+    padding: 12px;
+    border: 1px solid Lightgray;
+}
+
+.centralizar {
+    justify-content: center;
+    margin: 12px;
+    padding: 12px;
+}
